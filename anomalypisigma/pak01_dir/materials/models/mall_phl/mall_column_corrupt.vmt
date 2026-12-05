@@ -1,0 +1,8 @@
+// Mall of PhiLambda prototype - mall_column_a skin 1 (corrupted variant).
+// Swap at runtime with the prop's "Skin 1" input, same as the existing radio props.
+"VertexLitGeneric"
+{
+	"$basetexture" "pkvoidplaces/pb_setplankhell_walla_1_draw"
+	"$surfaceprop" "concrete"
+	"$selfillum" "1"
+}
