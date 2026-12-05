@@ -1,0 +1,5 @@
+"LightmappedGeneric"
+{
+    "$basetexture" "pinkblack/pk_wall_greymetalwall"
+    "$surfaceprop" "wood"
+}
