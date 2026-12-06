@@ -1,0 +1,7 @@
+// Mall of PhiLambda prototype - mall_column_a skin 0 (normal).
+// Reuses the Void Places pillar texture until a dedicated mall texture is painted.
+"VertexLitGeneric"
+{
+	"$basetexture" "pinkblack/pk_pillar_concrete"
+	"$surfaceprop" "concrete"
+}

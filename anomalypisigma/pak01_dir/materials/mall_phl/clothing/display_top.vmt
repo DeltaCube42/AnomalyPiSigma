@@ -1,0 +1,6 @@
+"LightmappedGeneric"
+{
+    "$basetexture" "pkvoidplaces/wc/coloredwalls/vp_dc_coloredwalls_white"
+    "$surfaceprop" "wood"
+    "$color" "[0.76 0.69 0.63]"
+}

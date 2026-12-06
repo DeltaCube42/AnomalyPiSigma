@@ -69,3 +69,48 @@
     "soundlevel"     "SNDLVL_NORM"
     "wave"           "aps_customaudio/tempdemoaudio/TA03.wav"
 }
+
+"aps.mall.corruptSting"
+{
+    "channel"        "CHAN_STATIC"
+    "volume"         "0.7"
+    "pitch"          "PITCH_NORM"
+    "soundlevel"     "SNDLVL_NORM"
+    "wave"           "buttons/og_test_chamber_neg_01.wav"
+}
+
+"aps.mall.toyHum"
+{
+    "channel"        "CHAN_STATIC"
+    "volume"         "0.7"
+    "pitch"          "PITCH_NORM"
+    "soundlevel"     "SNDLVL_NORM"
+    "wave"           "ambient/electrical/amb_monitor_buzz_lp_01.wav"
+}
+
+"aps.mall.kioskHum"
+{
+    "channel"        "CHAN_STATIC"
+    "volume"         "0.45"
+    "pitch"          "PITCH_NORM"
+    "soundlevel"     "SNDLVL_65dB"
+    "wave"           "ambient/electrical/amb_monitor_buzz_lp_01.wav"
+}
+
+"aps.mall.dollhouseHum"
+{
+    "channel"        "CHAN_STATIC"
+    "volume"         "0.35"
+    "pitch"          "PITCH_NORM"
+    "soundlevel"     "SNDLVL_60dB"
+    "wave"           "ambient/props/electric/amb_neon_hum_lp_01.wav"
+}
+
+"aps.mall.waterLeak"
+{
+    "channel"        "CHAN_STATIC"
+    "volume"         "1.0"
+    "pitch"          "PITCH_NORM"
+    "soundlevel"     "SNDLVL_80dB"
+    "wave"           "ambient/nature/water/amb_waterleak_lp_01.wav"
+}

@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "pkvoidplaces/wc/coloredwalls/vp_dc_coloredwalls_white"
+    "$color2" "[0.91 0.82 0.70]"
+}
