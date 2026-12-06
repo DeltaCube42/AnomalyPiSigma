@@ -1,0 +1,7 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "pinkblack/pk_wall_bricks_toplr"
+	"$surfaceprop" "wood"
+	"$bumpmap" "pinkblack/pk_video_wall_genbricks_sbump"
+	
+}

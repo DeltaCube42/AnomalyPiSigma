@@ -1,0 +1,7 @@
+"UnlitGeneric"
+{
+"$baseTexture" "pkvoidplaces/props/pb_wc_cpanel1_idle"
+"$surfaceprop" "brick"
+"$color" "[1,1,1]"
+"%keywords" "arcade"
+}
