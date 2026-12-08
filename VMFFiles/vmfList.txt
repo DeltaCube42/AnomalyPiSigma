@@ -3,7 +3,12 @@ For these maps to be compiled properly, you must make sure the file is located i
 When you run/compile a .vmf file, it will create a .bsp file at the same directory and have the same name. That file can be then uploaded and shared.
 Please note the name of your .vmf and what is within the map itself.
 
+sp_a1_aps_welcomeDEMO.vmf - Joshua - The opening of the tutorial/chapter 1 made specifically for the midterm, became final version.
+sp_a2_aps_lobby.vmf - Jxcal - The 2nd level, created by Jxcal, textured and lit up by Joshua. Origionally was going to be a hospital.
+sp_a3_aps_mensis.vmf - Joshua - The 3rd level, created by Joshua based off an offshoot of the "Mensis Madness" documentation.
+sp_a4_aps_mall.vmf - Joni - The 4th level, created by Joni based off the "Mall of ΦΛ" documentation.
+
 devtestermap.vmf - Joshua - Developer map for testing purposes. Feel free to use and edit however you'd like!
-sp_a1_aps_welcome.vmf - Joshua - The opening of the tutorial/chapter 1.
-sp_a1_aps_welcomeDEMO.vmf - Joshua - The opening of the tutorial/chapter 1 made specifically for the midterm.
+sp_a1_aps_welcome.vmf - Joshua - The opening of the tutorial/chapter 1 that was scrapped.
 sp_a2_aps_mensis.vmf - Joshua - First level based off of "Mensis Madness" documentation.
+map_ArcadeCraze.vmf - Noobington - Scrapped Arcade Map.

@@ -11,15 +11,29 @@
     "chapter2"
     {
         "title" "Chapter 2"
-        "subtitle"  "Daybreak"
-        "command"   "map sp_a2_aps_tutorial" //map name to start the second chapter and so on
+        "subtitle"  "The Lobby"
+        "command"   "map sp_a2_aps_lobby" //map name to start the second chapter and so on
         "pic"   "vgui/chapters/chapter2"
     }
-	"chapter3"
+    "chapter3"
     {
-        "title" "DEVSTUFF"
+        "title" "Chapter 3"
+        "subtitle"  "Daybreak"
+        "command"   "map sp_a3_aps_mensis" //map name to start the second chapter and so on
+        "pic"   "vgui/chapters/chapter3"
+    }
+    "chapter4"
+    {
+        "title" "Chapter 4"
+        "subtitle"  "The Mall"
+        "command"   "map sp_a4_aps_mall" //map name to start the second chapter and so on
+        "pic"   "vgui/chapters/chapter4"
+    }
+    "chapter5"
+    {
+        "title" "The Developer Map"
         "subtitle"  "Cool Developer Stuff!"
-        "command"   "map devtestermap" //map name to start the second chapter and so on
+        "command"   "map sp_a5_aps_dev" //map name to start the second chapter and so on
         "pic"   "vgui/chapters/developer"
     }
 }

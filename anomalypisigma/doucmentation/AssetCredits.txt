@@ -22,3 +22,10 @@ Source:
 https://steamcommunity.com/sharedfiles/filedetails/?id=3728671707
 
 -------------------------------------------------------------------
+
+Mall of ΦΛ — Third-Party Asset Credits (Joni)
+
+Void Places / Pink Places (P'nk Black): Adapted or modified colored-wall textures, hand-drawn wall textures, metallic wall textures, floor tiles, white plaster, blue carpet, and concrete pillar textures. Reused radio, card, and scenery models from the existing Anomaly Pi Sigma asset library. attribution is based on the inherited APS asset names;
+Portal 2 (Valve): Box model, tool materials, default engine materials, and reused sound effects.
+Left 4 Dead 2 (Valve): Adapted Hard Rain skybox materials (sky_l4d_c4m1_hdr), accessed through Portal 2's mounted assets. -Microsoft Drawing Text (GDI+): 68 signs for the different areas in the Mall. Same core code, just a change in color and text.
+Most Materials and Textures are simply altered or changed via Blender.

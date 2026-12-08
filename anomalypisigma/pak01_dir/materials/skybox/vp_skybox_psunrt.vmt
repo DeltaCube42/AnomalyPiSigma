@@ -1,0 +1,5 @@
+UnlitGeneric
+{
+	"$basetexture"	"skybox\vp_skybox_psunrt"
+	"$nofog" 1
+}

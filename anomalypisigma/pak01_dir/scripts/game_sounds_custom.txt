@@ -76,7 +76,7 @@
     "volume"         "0.7"
     "pitch"          "PITCH_NORM"
     "soundlevel"     "SNDLVL_NORM"
-    "wave"           "buttons/og_test_chamber_neg_01.wav"
+    "wave"           "mall_audio/og_test_chamber_neg_01.wav"
 }
 
 "aps.mall.toyHum"
@@ -85,7 +85,16 @@
     "volume"         "0.7"
     "pitch"          "PITCH_NORM"
     "soundlevel"     "SNDLVL_NORM"
-    "wave"           "ambient/electrical/amb_monitor_buzz_lp_01.wav"
+    "wave"           "mall_audio/amb_monitor_buzz_lp_01.wav"
+}
+
+"aps.mall.cartHum"
+{
+    "channel"        "CHAN_STATIC"
+    "volume"         "0.7"
+    "pitch"          "PITCH_NORM"
+    "soundlevel"     "SNDLVL_NORM"
+    "wave"           "mall_audio/amb_neon_hum_lp_01.wav"
 }
 
 "aps.mall.kioskHum"
@@ -94,7 +103,7 @@
     "volume"         "0.45"
     "pitch"          "PITCH_NORM"
     "soundlevel"     "SNDLVL_65dB"
-    "wave"           "ambient/electrical/amb_monitor_buzz_lp_01.wav"
+    "wave"           "mall_audio/amb_monitor_buzz_lp_01.wav"
 }
 
 "aps.mall.dollhouseHum"
@@ -103,7 +112,7 @@
     "volume"         "0.35"
     "pitch"          "PITCH_NORM"
     "soundlevel"     "SNDLVL_60dB"
-    "wave"           "ambient/props/electric/amb_neon_hum_lp_01.wav"
+    "wave"           "mall_audio/amb_neon_hum_lp_01.wav"
 }
 
 "aps.mall.waterLeak"
@@ -112,5 +121,5 @@
     "volume"         "1.0"
     "pitch"          "PITCH_NORM"
     "soundlevel"     "SNDLVL_80dB"
-    "wave"           "ambient/nature/water/amb_waterleak_lp_01.wav"
+    "wave"           "mall_audio/amb_waterleak_lp_01.wav"
 }
